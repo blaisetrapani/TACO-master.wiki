@@ -1,4 +1,4 @@
-* TACO (Trash Annotations in COntext) is a dataset of annotated pictures of trash, intended for use in image detection algorithms. TACO includes an implementation of Mask RCNN image detection trained on the dataset. 
+* TACO (Trash Annotations in COntext) is a dataset of annotated pictures of trash, intended for use in image detection algorithms. TACO includes an implementation of Mask RCNN image detection trained on the dataset. [TACO github](https://github.com/pedropro/TACO)
 * [MRCNN github](https://github.com/matterport/Mask_RCNN)
 * [COCO github](https://github.com/cocodataset/cocoapi)
 * Instructions for TACO:
