@@ -1,0 +1,1 @@
+Norfair is an open-source image tracking program designed to be compatible with any image detection algorithm which describes detected objects with xy coordinates. [norfair github](https://github.com/tryolabs/norfair)
