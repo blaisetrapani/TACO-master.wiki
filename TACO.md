@@ -1,0 +1,1 @@
+TACO (Trash Annotations in COntext) is a dataset of annotated picture of trash. TACO includes an implementation of Mask RCNN image detection trained on the dataset. [MRCNN github](https://github.com/matterport/Mask_RCNN) [COCO github](https://github.com/cocodataset/cocoapi)
