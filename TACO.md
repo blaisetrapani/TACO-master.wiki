@@ -2,7 +2,7 @@
 * [MRCNN github](https://github.com/matterport/Mask_RCNN)
 * [COCO github](https://github.com/cocodataset/cocoapi)
 * Instructions for TACO:
-> 1. install modules in requirements.txt, plus [coco python api](https://github.com/cocodataset/cocoapi) tensorflow 1.9.0 and keras 2.16
+> 1. install modules in requirements.txt, plus [coco python api](https://github.com/cocodataset/cocoapi) tensorflow 1.9.0 and keras 2.1.6
 > 2. download dataset
 > 3. download model presets
 > 4. run demo notebook
